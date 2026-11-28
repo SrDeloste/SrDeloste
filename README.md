@@ -21,6 +21,14 @@ Tenho interesse em desenvolvimento de software, automação e segurança da info
             src="https://custom-icon-badges.demolab.com/github/followers/SrDeloste?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Seguidores&logoColor=white"
         />
     </a>
+    <a href="https://www.linkedin.com/in/ezequiel-deloste-8489a818b/">
+        <img
+            alt="linkedin"
+            title="Me siga no Linkedin"
+            src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"
+        />
+    </a>        
+    
 </p>
 
 ---
